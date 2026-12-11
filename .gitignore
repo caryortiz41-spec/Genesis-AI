@@ -20,3 +20,6 @@
 /tests/*
 !/tests/test_memory.py
 **/__pycache__/
+
+!/src/context.py
+!/tests/test_context.py
