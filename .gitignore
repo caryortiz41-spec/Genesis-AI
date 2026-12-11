@@ -1,0 +1,15 @@
+# Deny by default; explicitly allow reviewed source paths.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/architecture.md
+# Private runtime data must never be committed.
+**/.env*
+**/*secret*
+**/*.db*
+**/*.sqlite*
+**/profile.json
+**/preferences.json
+**/memory.json
