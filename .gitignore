@@ -13,3 +13,10 @@
 **/profile.json
 **/preferences.json
 **/memory.json
+!/src/
+/src/*
+!/src/memory.py
+!/tests/
+/tests/*
+!/tests/test_memory.py
+**/__pycache__/
